@@ -1,0 +1,11 @@
+{
+  "name": "ble-extension",
+  "description": "Custom MakeCode extension with BLE output",
+  "dependencies": {
+    "core": "*",
+    "bluetooth": "*"
+  },
+  "files": [
+    "main.ts"
+  ]
+}
